@@ -1,0 +1,27 @@
+# Исходный код и сборочные скрипты (не публиковать!)
+*.py
+build_deb.sh
+install.sh
+
+# Проприетарные утилиты Broadcom и прошивки
+storcli
+storcli64
+storcli2
+firmware/
+*.rom
+*.fw
+*.efi
+*.deb
+
+# Временные файлы и логи
+logs*/
+backups/
+*.zip
+*.tar.gz
+*.build/
+*.dist/
+*.onefile-build/
+__pycache__/
+CmdTool*.log
+storcli*.log
+help.txt
