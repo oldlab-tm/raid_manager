@@ -74,3 +74,6 @@
    chmod +x "\$DESK_DIR/oldlab-raid.desktop"
    ```
    *(При первом запуске в GNOME нажмите по ярлыку правой кнопкой мыши и выберите **«Разрешить запуск»**.)*
+
+---
+`#StorCLI` `#StorCLI2` `#MegaRAID` `#Broadcom` `#LSI` `#RAID` `#Linux` `#Ubuntu` `#Debian` `#SysAdmin` `#ServerAdministration` `#HardwareRAID` `#HBA` `#JBOD` `#SMART` `#OLDLAB`
