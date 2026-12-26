@@ -1,3 +1,8 @@
+![Version](https://shields.io)
+![Platform](https://shields.io)
+![StorCLI](https://shields.io)
+![License](https://shields.io)
+
 # OLDLAB RAID Manager v1.0
 
 Автономная интерактивная утилита для диагностики, сбора логов, экспорта HTML-отчётов, настройки и прошивки аппаратных RAID/HBA-контроллеров LSI / Avago / Broadcom (на базе **StorCLI** и **StorCLI2**) для Linux (Ubuntu / Debian / Kali).
