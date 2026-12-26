@@ -33,3 +33,44 @@
 По лицензионным причинам проприетарные утилиты Broadcom и образы микропрограмм не входят в состав репозитория:
 1. Скачайте утилиты `storcli64` (ветки `007.xxxx`) и/или `storcli2` с официального портала поддержки Broadcom (https://broadcom.com) и скопируйте их в `/usr/bin/`.
 2. Скачайте нужные образы прошивок контроллеров (`.rom` / `.bin`) отдельно и поместите их в каталог `/usr/share/oldlab-raid/firmware/` или в рабочую папку запуска.
+
+## Создание ярлыка для запуска с Рабочего стола (при ручной установке)
+Чтобы запускать программу двойным кликом с автоматическим сохранением логов и `MANUAL.txt` в папку `OLDLAB_RAID` на Рабочем столе:
+
+1. Создайте скрипт-обёртку `/usr/bin/oldlab-raid-gui`:
+   ```bash
+   sudo tee /usr/bin/oldlab-raid-gui > /dev/null << 'WRAP'
+   #!/usr/bin/env bash
+   WORK_DIR="\$HOME/Рабочий стол/OLDLAB_RAID"
+   [ ! -d "\(HOME/Рабочий стол" ] && WORK_DIR="\)HOME/Desktop/OLDLAB_RAID"
+   mkdir -p "\$WORK_DIR"
+   cd "\$WORK_DIR" || exit 1
+   echo "=== OLDLAB RAID Manager ==="
+   echo "Рабочая папка: \$WORK_DIR"
+   sudo /usr/bin/oldlab-raid
+   echo ""
+   read -rp "Нажмите Enter, чтобы закрыть окно..."
+   WRAP
+   sudo chmod 755 /usr/bin/oldlab-raid-gui
+   ```
+
+2. Создайте ярлык в меню приложений и скопируйте его на Рабочий стол:
+   ```bash
+   sudo tee /usr/share/applications/oldlab-raid.desktop > /dev/null << 'DESK'
+   [Desktop Entry]
+   Version=1.0
+   Type=Application
+   Name=OLDLAB RAID Manager
+   Comment=Диагностика и прошивка RAID-контроллеров (StorCLI / StorCLI2)
+   Exec=/usr/bin/oldlab-raid-gui
+   Icon=drive-harddisk
+   Terminal=true
+   Categories=System;Utility;
+   DESK
+
+   DESK_DIR="\$HOME/Рабочий стол"
+   [ ! -d "\(DESK_DIR" ] && DESK_DIR="\)HOME/Desktop"
+   cp /usr/share/applications/oldlab-raid.desktop "\$DESK_DIR/"
+   chmod +x "\$DESK_DIR/oldlab-raid.desktop"
+   ```
+   *(При первом запуске в GNOME нажмите по ярлыку правой кнопкой мыши и выберите **«Разрешить запуск»**.)*
