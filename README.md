@@ -1,7 +1,7 @@
-![Version](https://shields.io)
-![Platform](https://shields.io)
-![StorCLI](https://shields.io)
-![License](https://shields.io)
+![Version](https://img.shields.io/badge/Version-v1.0-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-Linux%20x86__64-blue)
+![StorCLI](https://img.shields.io/badge/StorCLI-StorCLI%20%7C%20StorCLI2-orange)
+![License](https://img.shields.io/badge/License-Proprietary-lightgrey)
 
 # OLDLAB RAID Manager v1.0
 
