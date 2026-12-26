@@ -1,0 +1,26 @@
+Proprietary Software License
+
+Copyright (c) 2026 OLDLAB (oldlab.tm@gmail.com). All rights reserved.
+
+1. GRANT OF LICENSE
+OLDLAB grants you a non-exclusive, non-transferable license to download, install,
+and use the compiled binary of "OLDLAB RAID Manager" solely for internal
+diagnostic and administrative purposes on Linux systems.
+
+2. RESTRICTIONS
+You may NOT:
+- Reverse engineer, decompile, disassemble, or attempt to derive the source code
+  from the compiled binary.
+- Modify, adapt, or create derivative works based on the software.
+- Redistribute, sublicense, rent, lease, or sell the software or its components
+  without prior written permission from OLDLAB.
+
+3. THIRD-PARTY COMPONENTS
+This software acts as a wrapper for proprietary utilities (StorCLI / StorCLI2)
+and firmware images owned by Broadcom Inc. Users must obtain and use Broadcom
+utilities in accordance with Broadcom's respective end-user license agreements.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL OLDLAB BE LIABLE FOR ANY DATA LOSS, HARDWARE DAMAGE,
+OR OTHER DAMAGES ARISING FROM THE USE OF THIS SOFTWARE.
